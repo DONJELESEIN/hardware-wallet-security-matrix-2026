@@ -1,0 +1,6 @@
+id,name,openSourceFirmware,secureElement,airGapQr,clearSigning,slip39,referenceUsd
+trezor_safe_5,"Trezor Safe 5",true,"NDA-free EAL6+",false,true,true,169
+bitbox02_nova,"BitBox02 Nova",true,"Dual-chip EAL6+",false,true,false,159
+keystone_3_pro,"Keystone 3 Pro",true,"Triple SE",true,true,true,149
+onekey_pro,"OneKey Pro",true,"Quad EAL6+",true,true,false,278
+ledger_flex,"Ledger Flex",false,"ST33K1M5 EAL6+",false,true,false,249

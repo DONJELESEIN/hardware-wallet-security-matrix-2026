@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "2026.1",
+  "source": "https://signerbrief.com/",
+  "updatedAt": "2026-12-23",
+  "wallets": [
+    {
+      "id": "trezor_safe_5",
+      "name": "Trezor Safe 5",
+      "openSourceFirmware": true,
+      "secureElement": "NDA-free EAL6+",
+      "airGapQr": false,
+      "clearSigning": true,
+      "slip39": true,
+      "referenceUsd": 169
+    },
+    {
+      "id": "bitbox02_nova",
+      "name": "BitBox02 Nova",
+      "openSourceFirmware": true,
+      "secureElement": "Dual-chip EAL6+",
+      "airGapQr": false,
+      "clearSigning": true,
+      "slip39": false,
+      "referenceUsd": 159
+    },
+    {
+      "id": "keystone_3_pro",
+      "name": "Keystone 3 Pro",
+      "openSourceFirmware": true,
+      "secureElement": "Triple SE",
+      "airGapQr": true,
+      "clearSigning": true,
+      "slip39": true,
+      "referenceUsd": 149
+    },
+    {
+      "id": "onekey_pro",
+      "name": "OneKey Pro",
+      "openSourceFirmware": true,
+      "secureElement": "Quad EAL6+",
+      "airGapQr": true,
+      "clearSigning": true,
+      "slip39": false,
+      "referenceUsd": 278
+    },
+    {
+      "id": "ledger_flex",
+      "name": "Ledger Flex",
+      "openSourceFirmware": false,
+      "secureElement": "ST33K1M5 EAL6+",
+      "airGapQr": false,
+      "clearSigning": true,
+      "slip39": false,
+      "referenceUsd": 249
+    }
+  ]
+}
