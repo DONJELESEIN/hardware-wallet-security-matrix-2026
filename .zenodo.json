@@ -1,0 +1,33 @@
+{
+  "title": "Hardware Wallet & Metal Seed Backup Security Dataset (2026)",
+  "description": "CC0-1.0 open-data 2026 hardware wallet security architecture matrix (secure element, open-source firmware, air-gapped signing, Shamir/BIP-39 support) and metal seed backup fire/crush resilience dataset in JSON and CSV. Companion dataset for SignerBrief (https://signerbrief.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "hardware-wallet",
+    "bitcoin",
+    "self-custody",
+    "cryptocurrency-security",
+    "seed-backup",
+    "open-data",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://signerbrief.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://signerbrief.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
